@@ -14,7 +14,8 @@ Open http://127.0.0.1:8765. GitHub Pages publishes the root of `main`.
 
 ## Project selection
 
-The portfolio follows the curated project inventory and resume. Zyn's products
-(Nap, Jade, Zyn Lend, Collection Z, ZynScan) share one featured entry. The Legatia portfolio and 0x01
+The portfolio follows the curated project inventory and resume. Gweyn Research's work
+(Gweyn Harness, its tools and the telecom robot research) shares one featured entry, and so do
+Zyn's products (Nap, Jade, Zyn Lend, Collection Z, ZynScan). The Legatia portfolio and 0x01
 website are not presented as independent products. Only checked public links
 are included; repositories without public access are described without a source link.
